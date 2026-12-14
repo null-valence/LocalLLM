@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qwen-chat"
+version = "0.1.0"
+description = "Dual-model local terminal chat client for Qwen GGUF models served via llama.cpp"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "prompt_toolkit>=3.0.0",
+    "rich>=13.0.0",
+]
+
+[project.scripts]
+qwen-chat = "qwen_chat.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
