@@ -15,6 +15,7 @@ from prompt_toolkit.application import run_in_terminal
 from prompt_toolkit.completion import WordCompleter
 from prompt_toolkit.history import FileHistory
 from prompt_toolkit.key_binding import KeyBindings
+from rich.live import Live
 from rich.panel import Panel
 from rich.text import Text
 
@@ -292,7 +293,7 @@ def main() -> None:
                         target_text = blocks[idx][1]
                         label = f"Code block #{idx + 1 if idx >= 0 else len(blocks)}"
                     else:
-                        _, clean_ans = split_thinking_and_answer(last_reply)
+                        clean_ans = split_thinking_and_answer(last_reply)[1]
                         target_text = (
                             format_math_for_terminal(clean_ans)
                             if use_math_formatter

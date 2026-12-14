@@ -2,7 +2,7 @@ import re
 import shutil
 import sys
 
-from rich.console import Console, Group
+from rich.console import Console, ConsoleOptions, Group, RenderResult
 from rich.markdown import Markdown
 from rich.panel import Panel
 from rich.segment import Segment
@@ -23,7 +23,9 @@ class _PreRenderedLines:
     def __init__(self, lines: list[list[Segment]]):
         self.lines = lines
 
-    def __rich_console__(self, console_obj: Console, options):
+    def __rich_console__(
+        self, console: Console, options: ConsoleOptions
+    ) -> RenderResult:
         for idx, line in enumerate(self.lines):
             yield from line
             if idx < len(self.lines) - 1:
