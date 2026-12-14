@@ -14,4 +14,4 @@ exec bash" &
 sleep 5
 
 # 3. Open another Alacritty window and start your python chat script
-alacritty -T "Qwen Chat" -e bash -c "python ~/Projects/LocalLLM/chat.py; exec bash"
+alacritty -T "Qwen Chat" -e bash -c "PYTHONPATH=\"$HOME/Projects/LocalLLM/src\" python3 -m qwen_chat.chat; exec bash"
