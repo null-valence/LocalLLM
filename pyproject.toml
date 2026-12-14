@@ -3,6 +3,7 @@ requires = ["setuptools>=68.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
+license = { text = "MIT" }
 name = "qwen-chat"
 version = "0.1.0"
 description = "Dual-model local terminal chat client for Qwen GGUF models served via llama.cpp"

@@ -60,3 +60,7 @@ qwen-chat
 - Redraw screen: Ctrl+L or /redraw
 - System presets: /preset [default|cp|math|sys|concise] or /system [prompt]
 - Session & code tools: `/save [name], /load <name>, /sessions, /run [n], /copy [code [n]], /file <path> [msg], /compact [n], /undo, /retry, /stats, /help`
+
+## License
+
+Licensed under the MIT License.
